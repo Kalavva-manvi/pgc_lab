@@ -143,8 +143,8 @@ PGC_Lab/
 
 ## 👤 Author
 
-- **Akshatha M.**
-- GitHub Repository Owner: [@akshatha067](https://github.com/akshatha067)
+- **Kavya M.**
+- GitHub Repository Owner: [@Kalavva-manvi](https://github.com/Kalavva-manvi)
 - Department of Computer Science and Engineering (Artificial Intelligence)
 - Course: Parallel and GPU Computing (26ECAC304)
 ```
