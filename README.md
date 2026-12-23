@@ -11,17 +11,6 @@ A comprehensive laboratory repository featuring empirical benchmarks, microarchi
 
 ---
 
-## 📑 Master Laboratory Experiments Catalog
-
-| Experiment | Title | Paradigms & Tools | Key Empirical Highlights | Documentation & Code |
-| :--- | :--- | :--- | :--- | :--- |
-| **Lab 1** | **Performance Analysis of Matrix Multiplication** | Sequential C, OpenMP (8T), MPI (4-VMs), CUDA (RTX 5060 Ti) | $4000 \times 4000$ matrix multiplication; **1,155.63× CUDA speedup** (0.211s vs. 244.12s sequential CPU) | [**Lab Experiment 1**](Lab_Experiment_1/README.md) • [`Lab_Experiment_1/`](Lab_Experiment_1/) |
-| **Lab 2** | **Multithreaded Programming with Pthreads & OpenMP** | POSIX Threads (`pthreads`), OpenMP, Mutex, Critical, Barriers | $10^9$ numerical iterations; **10.4× speedup** on 16 threads (~98.4% parallel efficiency up to 6 threads) | [**Lab Experiment 2**](Lab_Experiment_2/README.md) • [`Lab_Experiment_2/`](Lab_Experiment_2/) |
-| **Lab 3** | **Analyze Synchronization Mechanisms** | Race Conditions, Critical Section, Hardware Atomic, POSIX Semaphore, Lock, Barrier | 10M shared increments; **Hardware Atomics 2.0× faster than Critical & Locks** (0.181s vs. 0.362s/0.376s at 8T); 81.44% data loss in race updates | [**Lab Experiment 3**](Lab_Experiment_3/README.md) • [`Lab_Experiment_3/`](Lab_Experiment_3/) |
-| **Lab 4** | **Cache Coherence (MSI/MESI/MOESI) & NUMA Performance** | Snooping Simulator, False Sharing (Adjacent vs Padded), NUMA Sweeps | **DRAM writebacks eliminated via MOESI Owned state**; **118× speedup via 64B cache line padding**; **23.75 GB/s NUMA sweep** | [**Lab Experiment 4**](Lab_Experiment_4/README.md) • [`Lab_Experiment_4/`](Lab_Experiment_4/) |
-| **Lab 5** | **Neural Network Layers in CUDA** | Custom CUDA C++, Dense GEMM + Bias, ReLU & Sigmoid Kernels | 2-layer forward inference pass (256 batch); **41.94× Kernel Speedup** (0.0275ms vs. 1.155ms CPU), **10.12× End-to-End Speedup** (0.114ms); 0.000000 max difference | [**Lab Experiment 5**](Lab_Experiment_5/README.md) • [`Lab_Experiment_5/`](Lab_Experiment_5/) |
-
----
 
 ## 🔬 Consolidated Benchmark Summary
 
